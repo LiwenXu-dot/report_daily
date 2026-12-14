@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 58" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <style>
+      @media (max-width: 42px) {
+        #interior g { stroke-width: 9 }
+        #interior .features { stroke-width: 8.5 }
+      }
+    </style>
+    <path id="head" d="M6 27 7 7Q8 2 12 5L26 14Q32 12 39 14L53 5Q57 2 57 8L58 27C69 62-6 62 6 27Z"/>
+    <path id="ear" d="M7 24 8 6 23 14Q15 14 7 24Z"/>
+    <path id="face" d="M21 28v3m22-3v3m-16 7q5 6 10 0"/>
+    <!-- Inset the light just enough to keep the antialiased ink edges static. -->
+    <mask id="interior" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="58">
+      <g stroke="black" stroke-width="7.5">
+        <use href="#head" fill="white"/>
+        <use href="#ear" fill="black"/>
+        <use class="features" href="#face" fill="none" stroke-width="7"/>
+      </g>
+    </mask>
+    <!-- One full gradient period travels left every two seconds. -->
+    <linearGradient id="pearl" gradientUnits="userSpaceOnUse" x1="-20" y1="0" x2="84" y2="0" spreadMethod="repeat">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".05" stop-color="#fbfdff"/>
+      <stop offset=".12" stop-color="#e5f4ff"/>
+      <stop offset=".21" stop-color="#b6e0ff"/>
+      <stop offset=".26" stop-color="#abd9ff"/>
+      <stop offset=".30" stop-color="#b4dfff"/>
+      <stop offset=".39" stop-color="#e0f1ff"/>
+      <stop offset=".45" stop-color="#fafcff"/>
+      <stop offset=".49" stop-color="#fffefa"/>
+      <stop offset=".53" stop-color="#fffdf5"/>
+      <stop offset=".60" stop-color="#fff3cd"/>
+      <stop offset=".67" stop-color="#ffe6a3"/>
+      <stop offset=".71" stop-color="#ffe39a"/>
+      <stop offset=".75" stop-color="#ffe7a8"/>
+      <stop offset=".85" stop-color="#fff6d9"/>
+      <stop offset=".94" stop-color="#fffef8"/>
+      <stop offset="1" stop-color="#ffffff"/>
+      <animateTransform attributeName="gradientTransform" type="translate"
+        from="0 0" to="-104 0" dur="2s" calcMode="linear" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#101010" stroke-width="5" fill="white">
+    <use href="#head"/>
+    <use href="#ear" fill="#101010"/>
+    <use href="#face" fill="none" stroke-width="4.5"/>
+  </g>
+  <rect width="64" height="58" fill="url(#pearl)" opacity=".82" mask="url(#interior)"/>
+</svg>
