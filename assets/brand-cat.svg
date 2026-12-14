@@ -19,25 +19,24 @@
     </mask>
     <!-- Broad blue and gold fields with one pearl highlight per repeat. -->
     <linearGradient id="pearl" gradientUnits="userSpaceOnUse" x1="-64" y1="0" x2="64" y2="0" spreadMethod="repeat">
-      <stop offset="0" stop-color="#71beff"/>
-      <stop offset=".045" stop-color="#7ec6ff"/>
-      <stop offset=".12" stop-color="#acddff"/>
-      <stop offset=".18" stop-color="#ccebef"/>
-      <stop offset=".24" stop-color="#eaf4d2"/>
-      <stop offset=".30" stop-color="#fcf4ad"/>
-      <stop offset=".38" stop-color="#ffe779"/>
-      <stop offset=".46" stop-color="#ffda5d"/>
-      <stop offset=".50" stop-color="#ffdb60"/>
-      <stop offset=".56" stop-color="#ffe57e"/>
-      <stop offset=".63" stop-color="#fff2ac"/>
-      <stop offset=".69" stop-color="#fff8d6"/>
-      <stop offset=".727" stop-color="#fffef4"/>
-      <stop offset=".75" stop-color="#ffffff"/>
-      <stop offset=".773" stop-color="#f6fcff"/>
-      <stop offset=".81" stop-color="#d6f0ff"/>
-      <stop offset=".87" stop-color="#9ed7ff"/>
-      <stop offset=".94" stop-color="#7bc6ff"/>
-      <stop offset="1" stop-color="#71beff"/>
+      <stop offset="0" stop-color="#b4d9fb"/>
+      <stop offset=".07" stop-color="#b8dcfa"/>
+      <stop offset=".18" stop-color="#c0dffa"/>
+      <stop offset=".27" stop-color="#cbe4f8"/>
+      <stop offset=".33" stop-color="#d2e6f0"/>
+      <stop offset=".40" stop-color="#dfebdb"/>
+      <stop offset=".475" stop-color="#eff1c6"/>
+      <stop offset=".53" stop-color="#fbf6ba"/>
+      <stop offset=".56" stop-color="#fef7b8"/>
+      <stop offset=".60" stop-color="#fff7c0"/>
+      <stop offset=".66" stop-color="#fff9d0"/>
+      <stop offset=".715" stop-color="#fffbe6"/>
+      <stop offset=".75" stop-color="#fffdf2"/>
+      <stop offset=".78" stop-color="#f0f6f2"/>
+      <stop offset=".835" stop-color="#daeaf4"/>
+      <stop offset=".90" stop-color="#c5e2f8"/>
+      <stop offset=".96" stop-color="#b5dafb"/>
+      <stop offset="1" stop-color="#b4d9fb"/>
       <animateTransform attributeName="gradientTransform" type="translate"
         from="0 0" to="-128 0" dur="1.2s" calcMode="linear" repeatCount="indefinite"/>
     </linearGradient>
