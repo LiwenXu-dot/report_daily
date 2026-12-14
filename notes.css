@@ -1,0 +1,183 @@
+/* 阿里妈妈方圆体 © 阿里妈妈. Share the original font from the personal site. */
+@font-face {
+  font-family: FangYuan;
+  src: local("Alimama FangYuanTi VF"), local("AlimamaFangYuanTiVF-Thin"),
+       url("/fonts/AlimamaFangYuanTiVF-Thin.ttf") format("truetype");
+  font-weight: 200 700;
+  font-display: swap;
+}
+:root {
+  --ink: #101010;
+  --theme-color: var(--ink);
+  --line: 3px solid var(--ink);
+  --width: min(86%, 1240px);
+  --header: clamp(80px, 12vh, 110px);
+  --footer: clamp(60px, 9vh, 88px);
+  --gap: clamp(30px, 4.5vw, 72px);
+  font: 450 17px/1.85 FangYuan, "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-variation-settings: "BEVL" 80;
+  background: white;
+  color: var(--ink);
+}
+body { margin: 0 }
+body, header, main, aside, section, article, footer, button, input, a, div:not(.katex *) { box-sizing: border-box }
+a { color: inherit; text-decoration: none }
+button, input { font: inherit; color: inherit; background: white }
+button { cursor: pointer }
+:focus-visible { outline: 3px dashed; outline-offset: 5px }
+.site-header, main, .site-footer, .menu { width: var(--width); margin-inline: auto }
+.site-header, .brand, .site-header nav, .github, .site-footer, .reading-links {
+  display: flex; align-items: center;
+}
+.site-header {
+  justify-content: space-between; border-bottom: var(--line);
+  min-height: var(--header); line-height: 1.2; font-weight: 700;
+}
+.brand { gap: 12px; font-size: 24px; letter-spacing: -.5px }
+.site-header nav { gap: clamp(24px,3vw,52px) }
+.site-header nav > a:not(.github) { position: relative; padding: 12px 2px }
+.site-header nav > a:not(.github):is([aria-current],:hover)::after {
+  position: absolute; content: ""; bottom: 2px; left: -3px; right: -3px; height: 5px;
+  background: currentColor; border-radius: 100% 60% 90% 50%; transform: rotate(-4deg);
+}
+.github { gap: 9px; padding: 10px 19px; border: var(--line); border-radius: 30px }
+.github svg, .menu svg {
+  width: 22px; height: 22px; fill: none; stroke: currentColor;
+  stroke-linecap: round; stroke-linejoin: round; stroke-width: 2.6;
+}
+.github svg:last-child { width: 17px }
+.github:hover { background: var(--ink); color: white }
+.site-footer {
+  border-top: var(--line); justify-content: center;
+  min-height: var(--footer); font-weight: 550;
+}
+.site-footer small { font-size: 15px }
+.site-footer a { margin-left: 1em; padding-left: 1em; border-left: 1px solid; font-weight: 400 }
+.site-footer a:hover { text-decoration: underline }
+.menu, .sidebar-toggle { display: none }
+main {
+  display: grid; grid-template-columns: clamp(250px,22vw,315px) minmax(0,1fr);
+  gap: var(--gap); min-height: calc(100dvh - var(--header) - var(--footer));
+  padding-block: clamp(32px,5vh,60px);
+}
+.sidebar {
+  position: sticky; top: 22px; align-self: start; max-height: calc(100dvh - 44px);
+  overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin;
+  border-right: var(--line); padding: 0 clamp(20px,2vw,32px) 0 0;
+}
+.sidebar::before {
+  content: '笔记目录'; display: block; font-weight: 700; font-size: 24px;
+  line-height: 1.3; margin-bottom: 20px;
+}
+body .sidebar .search { margin: 0 0 20px; border: none; padding: 0 }
+body .search .input-wrap {
+  display: flex; align-items: center; border: 2.5px solid; border-radius: 12px;
+  padding: 0 10px; gap: 9px;
+}
+body .input-wrap:focus-within { box-shadow: 3px 3px var(--ink) }
+body .search .input-wrap::before {
+  content: ''; width: 20px; height: 20px; flex: none;
+  background: center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='%23101010' fill='none' stroke-width='2.6' stroke-linecap='round'%3E%3Ccircle cx='10' cy='10' r='7'/%3E%3Cpath d='M15 15l6 6'/%3E%3C/svg%3E");
+}
+body .search .input-wrap input {
+  flex: 1; min-width: 0; font: inherit; font-size: 16px; line-height: 1.3;
+  border: 0; box-shadow: none; padding: 11px 0;
+}
+body .search .clear-button { width: 26px; line-height: 1 }
+body .search .clear-button circle { fill: black }
+body .search .matching-post { line-height: 1.6; overflow-wrap: anywhere }
+body .search .matching-post em { background: #eee; font-style: normal; font-weight: 700 }
+.sidebar-nav { font-size: 17px; font-weight: 650; line-height: 1.5 }
+.sidebar-nav ul { list-style: none; padding: 0; margin: 0 }
+.sidebar-nav > ul > li { margin: 9px 0 }
+.sidebar-nav > ul > li:first-child { margin-top: 0 }
+.sidebar-nav > ul > li:last-child { margin-bottom: 0 }
+.sidebar-nav li ul { margin: 5px 0 12px 8px; border-left: 2px solid; padding-left: 13px; font-size: 15px; font-weight: 450 }
+.sidebar-nav li li { margin: 3px 0 }
+.sidebar-nav p { margin: 0 }
+.sidebar-nav summary { cursor: pointer; padding-block: 4px }
+.sidebar-nav a { display: block; padding: 4px 0; overflow-wrap: anywhere }
+.sidebar-nav a.empty { color: #666 }
+.sidebar-nav a.empty::after { content: '空'; font-size: 11px; border: 1px solid; border-radius: 4px; margin-left: 7px; padding: 0 3px }
+.sidebar-nav a:hover, .sidebar-nav li.active > a.section-link { text-decoration: underline; text-underline-offset: 4px }
+.sidebar-nav a[aria-current] { padding: 7px 12px; background: var(--ink); color: white; border-radius: 9px; font-weight: 650 }
+.content { min-width: 0; display: flex; flex-direction: column }
+.markdown-section { overflow-wrap: anywhere }
+.markdown-section :is(h1,h2,h3,h4) { line-height: 1.4; margin: 1.5em 0 .6em; font-weight: 700; scroll-margin-top: 25px }
+.markdown-section h1 { margin-top: 0; font-size: clamp(30px,3.1vw,48px); letter-spacing: .01em }
+.markdown-section h2 { font-size: 1.55em; padding-bottom: .22em; border-bottom: 2px solid }
+.markdown-section h3 { font-size: 1.22em }
+.markdown-section p { margin: 1em 0 }
+.markdown-section a:not(.anchor, [rel]) { text-decoration: underline; text-underline-offset: 4px; font-weight: 600 }
+.markdown-section :is(ul,ol) { padding-left: 1.6em }
+.markdown-section li { margin: .5em 0 }
+.markdown-section blockquote { border-left: 4px solid; margin: 1em 0; padding-left: 1em }
+.markdown-section img { max-width: 100%; height: auto }
+.markdown-section pre { padding: 14px; background: #f6f6f6; border-radius: 10px; overflow-x: auto }
+.markdown-section table { border-collapse: collapse; overflow-x: auto; display: block }
+.markdown-section td, .markdown-section th { border: 1px solid; padding: 5px 10px }
+.markdown-section .katex { font-size: 1.08em }
+.markdown-section .katex-display { padding-block: 6px; overflow-x: auto; overflow-y: hidden }
+.markdown-section .katex:not(.katex-display .katex) { display: inline-block; max-width: 100%; vertical-align: middle; overflow-x: auto; overflow-y: hidden; padding-block: .15em }
+.markdown-section .katex-html { white-space: nowrap }
+.markdown-section .katex * { overflow-wrap: normal }
+.home .markdown-section { margin-block: auto }
+.opening { display: grid; grid-template-columns: 50% 50%; align-items: center; gap: 0 }
+.opening img { display: block; width: 100%; height: auto }
+.epigraph h1 { font-size: clamp(56px,5.4vw,84px); line-height: 1.3; margin: 0 0 .65em }
+.epigraph h1::after {
+  content: ''; display: block; width: 2em; height: .12em; margin-top: .05em;
+  border-top: .06em solid; border-radius: 50%; transform: rotate(-4deg);
+}
+.epigraph blockquote { padding: 0; border: none; font-size: clamp(17px,1.42vw,22px); font-weight: 600 }
+.epigraph > p { margin: 0; font-size: 18px; line-height: 1.8 }
+.reading-links { margin-top: 44px; justify-content: space-between; gap: 16px }
+.reading-links a {
+  border: var(--line); border-radius: 12px; box-shadow: 3px 3px; padding: 8px 18px;
+  font-size: 16px; font-weight: 650; line-height: 1.45;
+}
+.reading-links a:hover { background: var(--ink); color: white; box-shadow: 3px 3px var(--ink) }
+.reading-links a[rel=next] { margin-left: auto }
+.home .reading-links { margin-top: 24px }
+.home .reading-links a { margin: 0; background: var(--ink); color: white; box-shadow: 3px 3px var(--ink) }
+.home .reading-links a:hover { background: white; color: var(--ink) }
+@media (max-width: 1100px) {
+  :root { --width: 91%; --gap: 26px }
+  .opening { grid-template-columns: 1fr }
+  .opening img { width: min(62%, 298px); grid-row: 1; margin: auto }
+  .epigraph { text-align: center }
+  .epigraph h1 { margin-bottom: .3em }
+  .epigraph h1::after { margin-inline: auto }
+  .home .reading-links { justify-content: center }
+}
+@media (max-width: 800px) {
+  :root { --line: 2.5px solid; --header: 76px; --footer: 64px; font-size: 16px }
+  .brand { font-size: 19px; gap: 5px }
+  .brand img { width: 35px; height: auto }
+  .site-header nav { font-size: 15px; gap: 16px }
+  .github { border: none; padding: 0 }
+  .github span, .github svg:last-child { display: none }
+  .site-footer small { font-size: 13px }
+  .menu { display: flex; position: sticky; top: 0; z-index: 5; align-items: center; gap: 9px; padding: 12px 0; border: 0; font-weight: 600; box-shadow: 0 0 0 4.5vw white; clip-path: inset(0 -4.5vw) }
+  .markdown-section :is(h1,h2,h3,h4) { scroll-margin-top: 65px }
+  .markdown-section h1 { text-wrap: balance }
+  body.medium-zoom--opened .menu { z-index: auto }
+  .menu::after { content: '+'; font-size: 22px; line-height: 1; margin-left: auto }
+  .menu[aria-expanded=true]::after { content: '−' }
+  main { display: block; min-height: calc(100dvh - var(--header) - var(--footer) - 54px); padding: 18px 0 36px }
+  .sidebar { display: none; position: static; max-height: none; border: 0; padding: 0 2px 24px }
+  .directory-open .sidebar { display: block; overflow: visible }
+  .sidebar::before { display: none }
+  .directory-open .content { display: none }
+  .opening img { width: min(76%, 320px, 35dvh) }
+  .epigraph h1 { font-size: 46px; margin-top: 12px }
+  .epigraph blockquote p { margin: 12px 0 }
+  .epigraph > p { font-size: 16px }
+  .reading-links a { font-size: 15px; padding: 8px 12px }
+}
+@media (max-width: 540px) {
+  .site-header nav { gap: 12px }
+  .brand { font-size: 0; gap: 0 }
+  .brand img { width: 39px }
+  .github { padding-left: 4px }
+}
