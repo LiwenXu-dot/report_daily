@@ -101,7 +101,7 @@
       <stop offset="0.9875" stop-color="#fdf7ba"/>
       <stop offset="1" stop-color="#fef7b8"/>
       <animateTransform attributeName="gradientTransform" type="translate"
-        from="0 0" to="-101 0" dur="1.2s" calcMode="linear" repeatCount="indefinite"/>
+        from="0 0" to="-101 0" dur="0.8s" calcMode="linear" repeatCount="indefinite"/>
     </linearGradient>
   </defs>
   <g stroke="#101010" stroke-width="5" fill="white">
