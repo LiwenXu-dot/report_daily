@@ -17,25 +17,48 @@
         <use class="features" href="#face" fill="none" stroke-width="7"/>
       </g>
     </mask>
-    <!-- Broad blue and gold fields with one pearl highlight per repeat. -->
+    <!-- Smooth blue, pale cyan, ivory and yellow transitions with matching loop edges. -->
     <linearGradient id="pearl" gradientUnits="userSpaceOnUse" x1="-64" y1="0" x2="64" y2="0" spreadMethod="repeat">
       <stop offset="0" stop-color="#b4d9fb"/>
-      <stop offset=".07" stop-color="#b8dcfa"/>
-      <stop offset=".18" stop-color="#c0dffa"/>
-      <stop offset=".27" stop-color="#cbe4f8"/>
-      <stop offset=".33" stop-color="#d2e6f0"/>
-      <stop offset=".40" stop-color="#dfebdb"/>
-      <stop offset=".475" stop-color="#eff1c6"/>
-      <stop offset=".53" stop-color="#fbf6ba"/>
-      <stop offset=".56" stop-color="#fef7b8"/>
-      <stop offset=".60" stop-color="#fff7c0"/>
-      <stop offset=".66" stop-color="#fff9d0"/>
-      <stop offset=".715" stop-color="#fffbe6"/>
-      <stop offset=".75" stop-color="#fffdf2"/>
-      <stop offset=".78" stop-color="#f0f6f2"/>
-      <stop offset=".835" stop-color="#daeaf4"/>
-      <stop offset=".90" stop-color="#c5e2f8"/>
-      <stop offset=".96" stop-color="#b5dafb"/>
+      <stop offset="0.025" stop-color="#b5d9fb"/>
+      <stop offset="0.05" stop-color="#b6dbfa"/>
+      <stop offset="0.075" stop-color="#b9ddf9"/>
+      <stop offset="0.1" stop-color="#bcdff8"/>
+      <stop offset="0.125" stop-color="#c0e2f7"/>
+      <stop offset="0.15" stop-color="#c5e5f5"/>
+      <stop offset="0.175" stop-color="#c9e8f4"/>
+      <stop offset="0.2" stop-color="#ceebf2"/>
+      <stop offset="0.225" stop-color="#d2edf0"/>
+      <stop offset="0.25" stop-color="#d7efee"/>
+      <stop offset="0.275" stop-color="#dcf0ec"/>
+      <stop offset="0.3" stop-color="#e3f2e9"/>
+      <stop offset="0.325" stop-color="#eaf3e5"/>
+      <stop offset="0.35" stop-color="#f0f4e2"/>
+      <stop offset="0.375" stop-color="#f5f5dd"/>
+      <stop offset="0.4" stop-color="#f9f6d9"/>
+      <stop offset="0.425" stop-color="#faf6d3"/>
+      <stop offset="0.45" stop-color="#fcf6ca"/>
+      <stop offset="0.475" stop-color="#fdf7c1"/>
+      <stop offset="0.5" stop-color="#fef7ba"/>
+      <stop offset="0.525" stop-color="#fef7b8"/>
+      <stop offset="0.55" stop-color="#fef7ba"/>
+      <stop offset="0.575" stop-color="#fef8bf"/>
+      <stop offset="0.6" stop-color="#fef8c5"/>
+      <stop offset="0.625" stop-color="#fef8cd"/>
+      <stop offset="0.65" stop-color="#fef9d4"/>
+      <stop offset="0.675" stop-color="#fdf9db"/>
+      <stop offset="0.7" stop-color="#fdf9e0"/>
+      <stop offset="0.725" stop-color="#fbf9e4"/>
+      <stop offset="0.75" stop-color="#f5f7e7"/>
+      <stop offset="0.775" stop-color="#edf4ea"/>
+      <stop offset="0.8" stop-color="#e4f2ed"/>
+      <stop offset="0.825" stop-color="#dcefef"/>
+      <stop offset="0.85" stop-color="#d5ecf1"/>
+      <stop offset="0.875" stop-color="#cee8f4"/>
+      <stop offset="0.9" stop-color="#c6e4f6"/>
+      <stop offset="0.925" stop-color="#bfe0f8"/>
+      <stop offset="0.95" stop-color="#b9dcfa"/>
+      <stop offset="0.975" stop-color="#b5dafb"/>
       <stop offset="1" stop-color="#b4d9fb"/>
       <animateTransform attributeName="gradientTransform" type="translate"
         from="0 0" to="-128 0" dur="1.2s" calcMode="linear" repeatCount="indefinite"/>
