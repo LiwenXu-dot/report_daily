@@ -17,27 +17,29 @@
         <use class="features" href="#face" fill="none" stroke-width="7"/>
       </g>
     </mask>
-    <!-- One full gradient period travels left every two seconds. -->
-    <linearGradient id="pearl" gradientUnits="userSpaceOnUse" x1="-20" y1="0" x2="84" y2="0" spreadMethod="repeat">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset=".05" stop-color="#fbfdff"/>
-      <stop offset=".12" stop-color="#e5f4ff"/>
-      <stop offset=".21" stop-color="#b6e0ff"/>
-      <stop offset=".26" stop-color="#abd9ff"/>
-      <stop offset=".30" stop-color="#b4dfff"/>
-      <stop offset=".39" stop-color="#e0f1ff"/>
-      <stop offset=".45" stop-color="#fafcff"/>
-      <stop offset=".49" stop-color="#fffefa"/>
-      <stop offset=".53" stop-color="#fffdf5"/>
-      <stop offset=".60" stop-color="#fff3cd"/>
-      <stop offset=".67" stop-color="#ffe6a3"/>
-      <stop offset=".71" stop-color="#ffe39a"/>
-      <stop offset=".75" stop-color="#ffe7a8"/>
-      <stop offset=".85" stop-color="#fff6d9"/>
-      <stop offset=".94" stop-color="#fffef8"/>
-      <stop offset="1" stop-color="#ffffff"/>
+    <!-- Broad blue and gold fields with one pearl highlight per repeat. -->
+    <linearGradient id="pearl" gradientUnits="userSpaceOnUse" x1="-64" y1="0" x2="64" y2="0" spreadMethod="repeat">
+      <stop offset="0" stop-color="#71beff"/>
+      <stop offset=".045" stop-color="#7ec6ff"/>
+      <stop offset=".12" stop-color="#acddff"/>
+      <stop offset=".18" stop-color="#ccebef"/>
+      <stop offset=".24" stop-color="#eaf4d2"/>
+      <stop offset=".30" stop-color="#fcf4ad"/>
+      <stop offset=".38" stop-color="#ffe779"/>
+      <stop offset=".46" stop-color="#ffda5d"/>
+      <stop offset=".50" stop-color="#ffdb60"/>
+      <stop offset=".56" stop-color="#ffe57e"/>
+      <stop offset=".63" stop-color="#fff2ac"/>
+      <stop offset=".69" stop-color="#fff8d6"/>
+      <stop offset=".727" stop-color="#fffef4"/>
+      <stop offset=".75" stop-color="#ffffff"/>
+      <stop offset=".773" stop-color="#f6fcff"/>
+      <stop offset=".81" stop-color="#d6f0ff"/>
+      <stop offset=".87" stop-color="#9ed7ff"/>
+      <stop offset=".94" stop-color="#7bc6ff"/>
+      <stop offset="1" stop-color="#71beff"/>
       <animateTransform attributeName="gradientTransform" type="translate"
-        from="0 0" to="-104 0" dur="2s" calcMode="linear" repeatCount="indefinite"/>
+        from="0 0" to="-128 0" dur="1.2s" calcMode="linear" repeatCount="indefinite"/>
     </linearGradient>
   </defs>
   <g stroke="#101010" stroke-width="5" fill="white">
@@ -45,5 +47,5 @@
     <use href="#ear" fill="#101010"/>
     <use href="#face" fill="none" stroke-width="4.5"/>
   </g>
-  <rect width="64" height="58" fill="url(#pearl)" opacity=".82" mask="url(#interior)"/>
+  <rect width="64" height="58" fill="url(#pearl)" opacity=".93" mask="url(#interior)"/>
 </svg>
